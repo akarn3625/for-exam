@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSMOD Final Exam - Answer Sheet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+body {
+        font-family: 'Courier New', monospace;
+        background: linear-gradient(to bottom, #f0f0f0 0%, #e8e8e8 100%);
+        padding: 20px;
+    }
+
+    .exam-paper {
+        max-width: 900px;
+        margin: 0 auto;
+        background: white;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        position: relative;
+    }
+
+    .paper-lines {
+        background-image: repeating-linear-gradient(
+            transparent,
+            transparent 31px,
+            #e0e7ff 31px,
+            #e0e7ff 32px
+        );
+        padding: 40px 60px;
+        min-height: 100vh;
+    }
+
+    .header {
+        text-align: center;
+        margin-bottom: 30px;
+        border-bottom: 2px solid #333;
+        padding-bottom: 15px;
+    }
+
+    .header h1 {
+        font-size: 18px;
+        margin-bottom: 8px;
+        text-decoration: underline;
+    }
+
+    .header p {
+        font-size: 12px;
+        margin: 3px 0;
+    }
+
+    .student-info {
+        margin-bottom: 25px;
+        font-size: 14px;
+    }
+
+    .handwriting {
+        font-family: 'Comic Sans MS', cursive;
+        line-height: 32px;
+        color: #1e3a8a;
+    }
+
+    .section-title {
+        font-weight: bold;
+        text-decoration: underline;
+        margin-top: 25px;
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+
+    .question-number {
+        font-weight: bold;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        text-decoration: underline;
+    }
+
+    .part-label {
+        font-weight: bold;
+        margin-top: 15px;
+        margin-bottom: 8px;
+    }
+
+    .calculation {
+        margin-left: 30px;
+        font-family: 'Courier New', monospace;
+        background: #f8fafc;
+        padding: 10px;
+        border-left: 3px solid #3b82f6;
+        margin-top: 8px;
+        margin-bottom: 8px;
+    }
+
+    .table {
+        margin: 15px auto;
+        border-collapse: collapse;
+        background: white;
+    }
+
+    .table td, .table th {
+        border: 1px solid #333;
+        padding: 8px 12px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .table th {
+        background: #dbeafe;
+        font-weight: bold;
+    }
+
+    .underline {
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+    .box {
+        border: 2px solid #1e40af;
+        padding: 10px;
+        margin: 10px 0;
+        background: #eff6ff;
+    }
+
+    .highlight {
+        background: #fef08a;
+        padding: 2px 4px;
+    }
+
+    .answer-box {
+        border: 2px dashed #059669;
+        padding: 12px;
+        margin: 10px 0;
+        background: #f0fdf4;
+    }
+
+    .formula {
+        font-style: italic;
+        color: #7c3aed;
+        margin: 8px 0;
+    }
+
+    .page-number {
+        text-align: right;
+        margin-top: 30px;
+        font-size: 12px;
+        color: #666;
+    }
+
+    .checkmark {
+        color: #059669;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    .margin-note {
+        color: #dc2626;
+        font-size: 12px;
+        font-style: italic;
+        margin-left: 10px;
+    }
+
+    .navigation {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: white;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        z-index: 1000;
+    }
+
+    .nav-btn {
+        display: block;
+        margin: 5px 0;
+        padding: 8px 15px;
+        background: #3b82f6;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 12px;
+        text-align: left;
+    }
+
+    .nav-btn:hover {
+        background: #2563eb;
+    }
+
+    .nav-btn.active {
+        background: #1e40af;
+    }
+
+    @media print {
+        .navigation {
+            display: none;
+        }
+        body {
+            background: white;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="navigation">
+        <div style="font-weight: bold; margin-bottom: 10px; font-size: 14px;">Navigate:</div>
+        <button class="nav-btn" onclick="scrollToSection('header')">📄 Header</button>
+        <button class="nav-btn" onclick="scrollToSection('q-a1')">Q A1</button>
+        <button class="nav-btn" onclick="scrollToSection('q-a2')">Q A2</button>
+        <button class="nav-btn" onclick="scrollToSection('q-b1')">Q B1</button>
+        <button class="nav-btn" onclick="scrollToSection('q-b2')">Q B2</button>
+        <button class="nav-btn" onclick="window.print()" style="background: #059669;">🖨️ Print</button>
+    </div>
+<div class="exam-paper">
+    <div class="paper-lines handwriting">
+        <div class="header" id="header">
+            <h1>ASIA PACIFIC UNIVERSITY OF TECHNOLOGY & INNOVATION</h1>
+            <p>AQ077-3-2-PSMOD</p>
+            <p>PROBABILITY AND STATISTICAL MODELLING</p>
+            <p>FINAL EXAMINATION - 19 AUGUST 2025</p>
+        </div>
+
+        <div class="student-info">
+            <strong>Name:</strong> ________________<br>
+            <strong>Student ID:</strong> ________________<br>
+            <strong>Date:</strong> 19/08/2025<br>
+        </div>
+
+        <!-- SECTION A -->
+        <div class="section-title" id="q-a1">SECTION A (40 marks)</div>
+        
+        <div class="question-number">QUESTION A1 (20 marks)</div>
+
+        <div class="part-label">(a) Bank Waiting Time Hypothesis Test</div>
+        
+        Given: μ₀ = 20 minutes, n = 12, x̄ = 17 minutes, s = 4 minutes, α = 0.05
+
+        <div class="part-label">(i) Hypotheses:</div>
+        <div class="box">
+            H₀: μ = 20 (waiting time has not changed)<br>
+            H₁: μ < 20 (waiting time has been reduced)
+        </div>
+        <span class="margin-note">✓ This is a left-tailed test</span>
+
+        <div class="part-label">(ii) Rejection Region:</div>
+        Since n = 12 (small sample) and σ is unknown, we use t-distribution.<br>
+        df = n - 1 = 12 - 1 = 11
+        
+        <div class="calculation">
+            From t-table: t₀.₀₅,₁₁ = -1.796
+        </div>
+        
+        <div class="answer-box">
+            <strong>Rejection Region:</strong> Reject H₀ if t < -1.796
+        </div>
+
+        <div class="part-label">(iii) Test Statistic:</div>
+        <div class="formula">
+            t = (x̄ - μ₀) / (s/√n)
+        </div>
+        
+        <div class="calculation">
+            t = (17 - 20) / (4/√12)<br>
+            t = -3 / (4/3.464)<br>
+            t = -3 / 1.155<br>
+            <span class="highlight">t = -2.598</span>
+        </div>
+
+        <div class="part-label">(iv) Decision & Conclusion:</div>
+        Since t = -2.598 < -1.796 (in rejection region)<br><br>
+        
+        <div class="answer-box">
+            <strong>Decision:</strong> <span class="checkmark">REJECT H₀</span><br><br>
+            <strong>Conclusion:</strong> At 5% significance level, there is sufficient evidence that the average waiting time has been significantly reduced below 20 minutes.<br><br>
+            <strong>Implications:</strong> The new queue management system is effective. The bank can promote faster service times and expect improved customer satisfaction.
+        </div>
+
+        <div class="part-label">(b) Public Health Campaign Hypothesis Test</div>
+        
+        Given: p = 0.30, n = 500, p̂ = 0.24, α = 0.01
+
+        <div class="part-label">(i) Type of Test:</div>
+        <div class="box">
+            <strong>Z-test for proportion</strong> (because n is large and testing population proportion)
+        </div>
+
+        <div class="part-label">(ii) Test Type & Justification:</div>
+        <div class="box">
+            <strong>LEFT-TAILED TEST</strong><br><br>
+            <u>Justification:</u><br>
+            The claim states "at least 30%" (p ≥ 0.30)<br>
+            We want to test if actual proportion is less than 0.30<br>
+            H₀: p ≥ 0.30<br>
+            H₁: p < 0.30
+        </div>
+
+        <div class="part-label">(iii) Test Statistic Calculation:</div>
+        <div class="formula">
+            Z = (p̂ - p) / √[p(1-p)/n]
+        </div>
+
+        <div class="calculation">
+            q = 1 - p = 1 - 0.30 = 0.70<br><br>
+            SE = √[0.30 × 0.70 / 500]<br>
+            SE = √[0.21 / 500]<br>
+            SE = √0.00042<br>
+            SE = 0.0205<br><br>
+            Z = (0.24 - 0.30) / 0.0205<br>
+            Z = -0.06 / 0.0205<br>
+            <span class="highlight">Z = -2.927</span>
+        </div>
+
+        <div class="part-label">(iv) Critical Value:</div>
+        <div class="calculation">
+            For left-tailed test at α = 0.01:<br>
+            From Z-table: <span class="highlight">Z₀.₀₁ = -2.33</span>
+        </div>
+
+        <div class="part-label">(v) Decision & Implications:</div>
+        Since Z = -2.927 < -2.33 (in rejection region)
+        
+        <div class="answer-box">
+            <strong>Decision:</strong> <span class="checkmark">REJECT H₀</span><br><br>
+            <strong>Conclusion:</strong> At 1% significance level, there is strong evidence that the proportion of residents who reduced sugary beverage consumption is significantly less than 30%.<br><br>
+            <strong>Implications for Campaign:</strong><br>
+            • Campaign has NOT achieved the 30% target<br>
+            • Strategy needs improvement or revision<br>
+            • May require more resources or different approach<br>
+            • The result is highly significant (99% confidence)
+        </div>
+
+        <div class="page-number">Page 1 of 5</div>
+
+        <!-- QUESTION A2 -->
+        <div class="question-number" id="q-a2">QUESTION A2 (20 marks)</div>
+        
+        Sports Apparel Retailer - Running Shoes Decision<br>
+        Cost: RM200, Selling Price: RM450, Refund: RM100<br>
+        Demand: 6 to 10 pairs
+
+        <div class="part-label">(a) Payoff Table Construction (8 marks)</div>
+
+        <strong>Understanding:</strong><br>
+        • Profit per sold pair = 450 - 200 = RM250<br>
+        • Loss per unsold pair = 200 - 100 = RM100<br><br>
+
+        <div class="formula">
+            If Supply ≤ Demand: Payoff = Supply × 250<br>
+            If Supply > Demand: Payoff = (Demand × 250) - [(Supply - Demand) × 100]
+        </div>
+
+        <strong>Calculations:</strong>
+
+        <div class="calculation">
+            <u>Supply = 6:</u><br>
+            All demands: 6 × 250 = 1,500<br><br>
+
+            <u>Supply = 7:</u><br>
+            Demand 6: (6×250) - (1×100) = 1,400<br>
+            Demand 7+: 7 × 250 = 1,750<br><br>
+
+            <u>Supply = 8:</u><br>
+            Demand 6: (6×250) - (2×100) = 1,300<br>
+            Demand 7: (7×250) - (1×100) = 1,650<br>
+            Demand 8+: 8 × 250 = 2,000<br><br>
+
+            <u>Supply = 9:</u><br>
+            Demand 6: (6×250) - (3×100) = 1,200<br>
+            Demand 7: (7×250) - (2×100) = 1,550<br>
+            Demand 8: (8×250) - (1×100) = 1,900<br>
+            Demand 9+: 9 × 250 = 2,250<br><br>
+
+            <u>Supply = 10:</u><br>
+            Demand 6: (6×250) - (4×100) = 1,100<br>
+            Demand 7: (7×250) - (3×100) = 1,450<br>
+            Demand 8: (8×250) - (2×100) = 1,800<br>
+            Demand 9: (9×250) - (1×100) = 2,150<br>
+            Demand 10: 10 × 250 = 2,500
+        </div>
+
+        <table class="table">
+            <tr>
+                <th>Supply\Demand</th>
+                <th>6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th>10</th>
+            </tr>
+            <tr>
+                <td><strong>6</strong></td>
+                <td>1,500</td>
+                <td>1,500</td>
+                <td>1,500</td>
+                <td>1,500</td>
+                <td>1,500</td>
+            </tr>
+            <tr>
+                <td><strong>7</strong></td>
+                <td>1,400</td>
+                <td>1,750</td>
+                <td>1,750</td>
+                <td>1,750</td>
+                <td>1,750</td>
+            </tr>
+            <tr>
+                <td><strong>8</strong></td>
+                <td>1,300</td>
+                <td>1,650</td>
+                <td>2,000</td>
+                <td>2,000</td>
+                <td>2,000</td>
+            </tr>
+            <tr>
+                <td><strong>9</strong></td>
+                <td>1,200</td>
+                <td>1,550</td>
+                <td>1,900</td>
+                <td>2,250</td>
+                <td>2,250</td>
+            </tr>
+            <tr>
+                <td><strong>10</strong></td>
+                <td>1,100</td>
+                <td>1,450</td>
+                <td>1,800</td>
+                <td>2,150</td>
+                <td>2,500</td>
+            </tr>
+        </table>
+
+        <div class="page-number">Page 2 of 5</div>
+
+        <div class="part-label">(b) Expected Value Calculations (10 marks)</div>
+
+        Given Probabilities:<br>
+        P(6) = 0.15, P(7) = 0.25, P(8) = 0.30, P(9) = 0.20, P(10) = 0.10
+
+        <div class="formula">
+            EV = Σ[P(Demand) × Payoff]
+        </div>
+
+        <div class="calculation">
+            <u>EV(Supply = 6):</u><br>
+            = 0.15(1500) + 0.25(1500) + 0.30(1500) + 0.20(1500) + 0.10(1500)<br>
+            = 225 + 375 + 450 + 300 + 150<br>
+            = <strong>1,500</strong><br><br>
+
+            <u>EV(Supply = 7):</u><br>
+            = 0.15(1400) + 0.25(1750) + 0.30(1750) + 0.20(1750) + 0.10(1750)<br>
+            = 210 + 437.5 + 525 + 350 + 175<br>
+            = <strong>1,697.5</strong><br><br>
+
+            <u>EV(Supply = 8):</u><br>
+            = 0.15(1300) + 0.25(1650) + 0.30(2000) + 0.20(2000) + 0.10(2000)<br>
+            = 195 + 412.5 + 600 + 400 + 200<br>
+            = <strong>1,807.5</strong><br><br>
+
+            <u>EV(Supply = 9):</u><br>
+            = 0.15(1200) + 0.25(1550) + 0.30(1900) + 0.20(2250) + 0.10(2250)<br>
+            = 180 + 387.5 + 570 + 450 + 225<br>
+            = <span class="highlight"><strong>1,812.5</strong></span> ← Highest!<br><br>
+
+            <u>EV(Supply = 10):</u><br>
+            = 0.15(1100) + 0.25(1450) + 0.30(1800) + 0.20(2150) + 0.10(2500)<br>
+            = 165 + 362.5 + 540 + 430 + 250<br>
+            = <strong>1,747.5</strong>
+        </div>
+
+        <table class="table">
+            <tr>
+                <th>Supply</th>
+                <th>Expected Value (RM)</th>
+            </tr>
+            <tr><td>6</td><td>1,500.00</td></tr>
+            <tr><td>7</td><td>1,697.50</td></tr>
+            <tr><td>8</td><td>1,807.50</td></tr>
+            <tr style="background: #fef08a;"><td><strong>9</strong></td><td><strong>1,812.50</strong></td></tr>
+            <tr><td>10</td><td>1,747.50</td></tr>
+        </table>
+
+        <div class="part-label">(c) Best Stocking Decision (2 marks)</div>
+
+        <div class="answer-box">
+            <strong>DECISION: Stock 9 pairs</strong> <span class="checkmark">✓</span><br><br>
+            <u>Reason:</u> EV(9) = RM1,812.50 is the highest expected value among all options. This decision balances the risk of understocking vs overstocking and maximizes expected profit.
+        </div>
+
+        <div class="page-number">Page 3 of 5</div>
+
+        <!-- SECTION B -->
+        <div class="section-title" id="q-b1">SECTION B (60 marks)</div>
+
+        <div class="question-number">QUESTION B1 (30 marks)</div>
+
+        <div class="part-label">(a) Chi-Square Test of Independence (17 marks)</div>
+
+        Testing: Career support preference vs Year of study<br>
+        n = 200 students, α = 0.10
+
+        <strong>Observed Frequencies:</strong>
+        <table class="table">
+            <tr>
+                <th>Year</th>
+                <th>Career Counselling</th>
+                <th>Resume Review</th>
+                <th>Online Portal</th>
+                <th>Total</th>
+            </tr>
+            <tr>
+                <td>Year 1</td><td>28</td><td>22</td><td>10</td><td>60</td>
+            </tr>
+            <tr>
+                <td>Year 2</td><td>30</td><td>18</td><td>22</td><td>70</td>
+            </tr>
+            <tr>
+                <td>Year 3</td><td>25</td><td>35</td><td>10</td><td>70</td>
+            </tr>
+            <tr>
+                <td><strong>Total</strong></td><td><strong>83</strong></td><td><strong>75</strong></td><td><strong>42</strong></td><td><strong>200</strong></td>
+            </tr>
+        </table>
+
+        <div class="part-label">Step 1: Hypotheses</div>
+        <div class="box">
+            H₀: Career support preference is independent of year of study<br>
+            H₁: Career support preference is dependent on year of study
+        </div>
+
+        <div class="part-label">Step 2: Critical Value</div>
+        <div class="calculation">
+            df = (r-1)(c-1) = (3-1)(3-1) = 4<br>
+            α = 0.10<br>
+            From χ² table: <span class="highlight">χ²₀.₁₀,₄ = 7.779</span><br><br>
+            Rejection Region: Reject H₀ if χ² > 7.779
+        </div>
+
+        <div class="part-label">Step 3: Expected Frequencies</div>
+        <div class="formula">
+            E = (Row Total × Column Total) / Grand Total
+        </div>
+
+        <div class="calculation">
+            <u>Year 1:</u><br>
+            E₁₁ = (60×83)/200 = 24.90<br>
+            E₁₂ = (60×75)/200 = 22.50<br>
+            E₁₃ = (60×42)/200 = 12.60<br><br>
+
+            <u>Year 2:</u><br>
+            E₂₁ = (70×83)/200 = 29.05<br>
+            E₂₂ = (70×75)/200 = 26.25<br>
+            E₂₃ = (70×42)/200 = 14.70<br><br>
+
+            <u>Year 3:</u><br>
+            E₃₁ = (70×83)/200 = 29.05<br>
+            E₃₂ = (70×75)/200 = 26.25<br>
+            E₃₃ = (70×42)/200 = 14.70
+        </div>
+
+        <div class="part-label">Step 4: Calculate χ²</div>
+        <div class="formula">
+            χ² = Σ[(O - E)²/E]
+        </div>
+
+        <table class="table" style="font-size: 11px;">
+            <tr>
+                <th>Cell</th>
+                <th>O</th>
+                <th>E</th>
+                <th>(O-E)</th>
+                <th>(O-E)²</th>
+                <th>(O-E)²/E</th>
+            </tr>
+            <tr><td>Y1,CC</td><td>28</td><td>24.90</td><td>3.10</td><td>9.61</td><td>0.386</td></tr>
+            <tr><td>Y1,RR</td><td>22</td><td>22.50</td><td>-0.50</td><td>0.25</td><td>0.011</td></tr>
+            <tr><td>Y1,OP</td><td>10</td><td>12.60</td><td>-2.60</td><td>6.76</td><td>0.537</td></tr>
+            <tr><td>Y2,CC</td><td>30</td><td>29.05</td><td>0.95</td><td>0.90</td><td>0.031</td></tr>
+            <tr><td>Y2,RR</td><td>18</td><td>26.25</td><td>-8.25</td><td>68.06</td><td>2.593</td></tr>
+            <tr><td>Y2,OP</td><td>22</td><td>14.70</td><td>7.30</td><td>53.29</td><td>3.625</td></tr>
+            <tr><td>Y3,CC</td><td>25</td><td>29.05</td><td>-4.05</td><td>16.40</td><td>0.565</td></tr>
+            <tr><td>Y3,RR</td><td>35</td><td>26.25</td><td>8.75</td><td>76.56</td><td>2.917</td></tr>
+            <tr><td>Y3,OP</td><td>10</td><td>14.70</td><td>-4.70</td><td>22.09</td><td>1.503</td></tr>
+        </table>
+
+        <div class="calculation">
+            χ² = 0.386 + 0.011 + 0.537 + 0.031 + 2.593 + 3.625 + 0.565 + 2.917 + 1.503<br>
+            <span class="highlight">χ² = 12.168</span>
+        </div>
+
+        <div class="part-label">Step 5: Decision & Conclusion</div>
+        Since χ² = 12.168 > 7.779 (critical value)
+
+        <div class="answer-box">
+            <strong>Decision:</strong> <span class="checkmark">REJECT H₀</span><br><br>
+            <strong>Conclusion:</strong> At 10% significance level, there IS sufficient evidence that career support preference is dependent on (associated with) year of study.<br><br>
+            <u>Interpretation:</u> Different year students have different preferences - Year 2 prefers online portals, Year 3 prefers resume reviews more than expected.
+        </div>
+
+        <div class="page-number">Page 4 of 5</div>
+
+        <div class="part-label">(b) T-Test for Protein Bar Calories (13 marks)</div>
+
+        Data: 198,202,201,200,199,203,197,201,204,200,198,205,199,200,196,204,200,202,199,201<br>
+        Advertised: μ₀ = 200 kcal, n = 20, α = 0.05
+
+        <div class="part-label">Step 1: Calculate Sample Statistics</div>
+
+        <div class="calculation">
+            <u>Sample Mean (x̄):</u><br>
+            Sum = 198+202+201+...+199+201 = 4,009<br>
+            x̄ = 4,009 / 20 = <strong>200.45 kcal</strong><br><br>
+
+            <u>Sample Standard Deviation (s):</u><br>
+            Σ(xᵢ - x̄)² = 109.55<br>
+            s² = 109.55 / 19 = 5.766<br>
+            s = √5.766 = <strong>2.401 kcal</strong>
+        </div>
+
+        <div class="part-label">Step 2: Hypotheses</div>
+        <div class="box">
+            H₀: μ = 200 (actual = advertised)<br>
+            H₁: μ ≠ 200 (actual differs from advertised)<br><br>
+            This is a TWO-TAILED test
+        </div>
+
+        <div class="part-label">Step 3: Critical Value</div>
+        <div class="calculation">
+            df = n - 1 = 20 - 1 = 19<br>
+            α = 0.05 (two-tailed, so α/2 = 0.025 each tail)<br>
+            From t-table: <span class="highlight">t₀.₀₂₅,₁₉ = ±2.093</span><br><br>
+            Rejection Region: Reject H₀ if |t| > 2.093
+        </div>
+
+        <div class="part-label">Step 4: Calculate Test Statistic</div>
+        <div class="formula">
+            t = (x̄ - μ₀) / (s/√n)
+        </div>
+
+        <div class="calculation">
+            t = (200.45 - 200) / (2.401/√20)<br>
+            t = 0.45 / (2.401/4.472)<br>
+            t = 0.45 / 0.537<br>
+            <span class="highlight">t = 0.838</span>
+        </div>
+
+        <div class="part-label">Step 5: Decision & Conclusion</div>
+        Since |t| = 0.838 < 2.093 (NOT in rejection region)
+
+        <div class="answer-box">
+            <strong>Decision:</strong> FAIL TO REJECT H₀<br><br>
+            <strong>Conclusion:</strong> At 5% significance level, there is insufficient evidence that the mean calorie content differs from 200 kcal.<br><br>
+            The protein bars' labeling appears accurate. The small difference (0.45 kcal) is not statistically significant.
+        </div>
+
+        <div class="page-number">Page 5 of 5</div>
+
+        <!-- QUESTION B2 -->
+        <div class="question-number" id="q-b2">QUESTION B2 (30 marks)</div>
+
+        <div class="part-label">(a) Organic Farm - Vegetable Box Decision (15 marks)</div>
+
+        <table class="table">
+            <tr>
+                <th>Market Response</th>
+                <th>Probability</th>
+                <th>Soft Launch</th>
+                <th>Full Launch</th>
+            </tr>
+            <tr><td>High</td><td>0.4</td><td>80</td><td>150</td></tr>
+            <tr><td>Moderate</td><td>0.4</td><td>40</td><td>60</td></tr>
+            <tr><td>Low</td><td>0.2</td><td>-20</td><td>-50</td></tr>
+        </table>
+        (Values in RM thousands)
+
+        <div class="part-label">(i) Expected Value (EV) - 5 marks</div>
+        <div class="formula">
+            EV = Σ[P × Payoff]
+        </div>
+
+        <div class="calculation">
+            <u>EV(Soft Launch):</u><br>
+            = 0.4(80) + 0.4(40) + 0.2(-20)<br>
+            = 32 + 16 - 4<br>
+            = <strong>44</strong> (RM'000) = <strong>RM44,000</strong><br><br>
+
+            <u>EV(Full Launch):</u><br>
+            = 0.4(150) + 0.4(60) + 0.2(-50)<br>
+            = 60 + 24 - 10<br>
+            = <span class="highlight"><strong>74</strong> (RM'000) = <strong>RM74,000</strong></span>
+        </div>
+
+        <div class="answer-box">
+            <strong>RECOMMENDATION: Full Launch</strong> <span class="checkmark">✓</span><br>
+            EV(Full) = RM74,000 > EV(Soft) = RM44,000<br>
+            Expected to earn RM30,000 more profit
+        </div>
+
+        <div class="part-label">(ii) Expected Opportunity Loss (EOL) - 7 marks</div>
+
+        <strong>Step 1: Opportunity Loss Table</strong><br>
+        Regret = Best Outcome - Actual Outcome
+
+        <div class="calculation">
+            <u>High Response:</u> Best = 150<br>
+            Soft: 150 - 80 = 70<br>
+            Full: 150 - 150 = 0<br><br>
+
+            <u>Moderate Response:</u> Best = 60<br>
+            Soft: 60 - 40 = 20<br>
+            Full: 60 - 60 = 0<br><br>
+
+            <u>Low Response:</u> Best = -20 (less loss)<br>
+            Soft: -20 - (-20) = 0<br>
+            Full: -20 - (-50) = 30
+        </div>
+
+        <table class="table">
+            <tr>
+                <th>Market Response</th>
+                <th>P</th>
+                <th>Soft Launch</th>
+                <th>Full Launch</th>
+            </tr>
+            <tr><td>High</td><td>0.4</td><td>70</td><td>0</td></tr>
+            <tr><td>Moderate</td><td>0.4</td><td>20</td><td>0</td></tr>
+            <tr><td>Low</td><td>0.2</td><td>0</td><td>30</td></tr>
+        </table>
+
+        <strong>Step 2: Calculate EOL</strong>
+
+        <div class="calculation">
+            <u>EOL(Soft Launch):</u><br>
+            = 0.4(70) + 0.4(20) + 0.2(0)<br>
+            = 28 + 8 + 0<br>
+            = <strong>36</strong> (RM'000) = <strong>RM36,000</strong><br><br>
+
+            <u>EOL(Full Launch):</u><br>
+            = 0.4(0) + 0.4(0) + 0.2(30)<br>
+            = 0 + 0 + 6<br>
+            = <span class="highlight"><strong>6</strong> (RM'000) = <strong>RM6,000</strong></span>
+        </div>
+
+        <div class="answer-box">
+            <strong>DECISION: Full Launch</strong> (Minimum EOL)<br>
+            EOL(Full) = RM6,000 minimizes regret<br>
+            Only RM6,000 potential regret vs RM36,000 for Soft Launch
+        </div>
+
+        <div class="part-label">(iii) Expected Value of Perfect Information (EVPI) - 3 marks</div>
+        <div class="formula">
+            EVPI = EV(under certainty) - EV(under uncertainty)
+        </div>
+
+        <div class="calculation">
+            <u>EV under Certainty:</u><br>
+            (Choose best for each scenario if we knew in advance)<br>
+            = 0.4(150) + 0.4(60) + 0.2(-20)<br>
+            = 60 + 24 - 4<br>
+            = <strong>80</strong> (RM'000)<br><br>
+
+            <u>EV under Uncertainty:</u><br>
+            = Best EV = Full Launch = 74 (RM'000)<br><br>
+
+            <u>EVPI:</u><br>
+            = 80 - 74<br>
+            = <span class="highlight"><strong>6</strong> (RM'000) = <strong>RM6,000</strong></span>
+        </div>
+
+        <div class="answer-box">
+            <strong>EVPI = RM6,000</strong><br><br>
+            This is the maximum amount the farm should pay for perfect market research. Perfect information is worth RM6,000.<br><br>
+            Note: EVPI = Minimum EOL ✓ (confirms calculation)
+        </div>
+
+        <div class="page-number">Page 6 of 7</div>
+
+        <div class="part-label">(b) Mobile Tech Startup - International Expansion (15 marks)</div>
+
+        <table class="table">
+            <tr>
+                <th>Market Condition</th>
+                <th>Strategy X</th>
+                <th>Strategy Y</th>
+                <th>Strategy Z</th>
+            </tr>
+            <tr><td>High Adoption</td><td>180</td><td>140</td><td>100</td></tr>
+            <tr><td>Moderate Adoption</td><td>60</td><td>70</td><td>50</td></tr>
+            <tr><td>Low Adoption</td><td>-40</td><td>-10</td><td>-5</td></tr>
+        </table>
+        (Values in RM thousands)
+
+        <div class="part-label">(i) Maximin Approach - 2 marks</div>
+        <em>Choose strategy with best worst-case outcome</em>
+
+        <div class="calculation">
+            Strategy X: min(180, 60, -40) = <strong>-40</strong><br>
+            Strategy Y: min(140, 70, -10) = <strong>-10</strong><br>
+            Strategy Z: min(100, 50, -5) = <strong>-5</strong> ← Maximum!
+        </div>
+
+        <div class="answer-box">
+            <strong>DECISION: Strategy Z</strong> <span class="checkmark">✓</span><br>
+            Best worst-case = -5 (smallest loss)<br>
+            Most conservative/safe option
+        </div>
+
+        <div class="part-label">(ii) Minimax Regret - 5 marks</div>
+
+        <strong>Step 1: Opportunity Loss Table</strong>
+
+        <div class="calculation">
+            <u>High Adoption:</u> Best = 180<br>
+            X: 180-180 = 0, Y: 180-140 = 40, Z: 180-100 = 80<br><br>
+
+            <u>Moderate Adoption:</u> Best = 70<br>
+            X: 70-60 = 10, Y: 70-70 = 0, Z: 70-50 = 20<br><br>
+
+            <u>Low Adoption:</u> Best = -5 (least loss)<br>
+            X: -5-(-40) = 35, Y: -5-(-10) = 5, Z: -5-(-5) = 0
+        </div>
+
+        <table class="table">
+            <tr>
+                <th>Market</th>
+                <th>Strategy X</th>
+                <th>Strategy Y</th>
+                <th>Strategy Z</th>
+            </tr>
+            <tr><td>High</td><td>0</td><td>40</td><td>80</td></tr>
+            <tr><td>Moderate</td><td>10</td><td>0</td><td>20</td></tr>
+            <tr><td>Low</td><td>35</td><td>5</td><td>0</td></tr>
+        </table>
+
+        <strong>Step 2: Maximum Regret per Strategy</strong>
+
+        <div class="calculation">
+            Strategy X: max(0, 10, 35) = <strong>35</strong> ← Minimum!<br>
+            Strategy Y: max(40, 0, 5) = <strong>40</strong><br>
+            Strategy Z: max(80, 20, 0) = <strong>80</strong>
+        </div>
+
+        <div class="answer-box">
+            <strong>DECISION: Strategy X</strong> <span class="checkmark">✓</span><br>
+            Minimizes maximum regret (35 vs 40 vs 80)<br>
+            Best for avoiding large regrets
+        </div>
+
+        <div class="part-label">(iii) Equal Likelihood (Laplace) - 4 marks</div>
+        <em>Assume all outcomes equally likely: P = 1/3 each</em>
+
+        <div class="calculation">
+            <u>Strategy X:</u><br>
+            = (1/3)(180) + (1/3)(60) + (1/3)(-40)<br>
+            = 60 + 20 - 13.33<br>
+            = <span class="highlight"><strong>66.67</strong></span> (RM'000)<br><br>
+
+            <u>Strategy Y:</u><br>
+            = (1/3)(140) + (1/3)(70) + (1/3)(-10)<br>
+            = 46.67 + 23.33 - 3.33<br>
+            = <span class="highlight"><strong>66.67</strong></span> (RM'000)<br><br>
+
+            <u>Strategy Z:</u><br>
+            = (1/3)(100) + (1/3)(50) + (1/3)(-5)<br>
+            = 33.33 + 16.67 - 1.67<br>
+            = <strong>48.33</strong> (RM'000)
+        </div>
+
+        <div class="answer-box">
+            <strong>DECISION: Strategy X or Strategy Y</strong> (tie)<br>
+            Both have average = RM66,670<br>
+            Strategy Y preferred (less downside: -10 vs -40)
+        </div>
+
+        <div class="part-label">(iv) Hurwicz Criterion (α = 0.7) - 4 marks</div>
+        <em>α = 0.7 → 70% optimism, 30% pessimism</em>
+
+        <div class="formula">
+            Hurwicz = α(Maximum) + (1-α)(Minimum)
+        </div>
+
+        <div class="calculation">
+            <u>Strategy X:</u><br>
+            Max = 180, Min = -40<br>
+            = 0.7(180) + 0.3(-40)<br>
+            = 126 - 12<br>
+            = <span class="highlight"><strong>114</strong></span> (RM'000) ← Highest!<br><br>
+
+            <u>Strategy Y:</u><br>
+            Max = 140, Min = -10<br>
+            = 0.7(140) + 0.3(-10)<br>
+            = 98 - 3<br>
+            = <strong>95</strong> (RM'000)<br><br>
+
+            <u>Strategy Z:</u><br>
+            Max = 100, Min = -5<br>
+            = 0.7(100) + 0.3(-5)<br>
+            = 70 - 1.5<br>
+            = <strong>68.5</strong> (RM'000)
+        </div>
+
+        <div class="answer-box">
+            <strong>DECISION: Strategy X</strong> <span class="checkmark">✓</span><br>
+            Hurwicz value = RM114,000 (highest)<br>
+            Best for moderately optimistic decision-maker
+        </div>
+
+        <div class="page-number">Page 7 of 7</div>
+
+        <!-- SUMMARY -->
+        <div class="section-title" style="margin-top: 40px;">SUMMARY OF ANSWERS</div>
+
+        <table class="table">
+            <tr>
+                <th>Question</th>
+                <th>Decision/Conclusion</th>
+                <th>Key Value</th>
+            </tr>
+            <tr>
+                <td><strong>A1(a)</strong></td>
+                <td>REJECT H₀ - Waiting time reduced</td>
+                <td>t = -2.598</td>
+            </tr>
+            <tr>
+                <td><strong>A1(b)</strong></td>
+                <td>REJECT H₀ - Proportion < 30%</td>
+                <td>Z = -2.927</td>
+            </tr>
+            <tr>
+                <td><strong>A2</strong></td>
+                <td>Stock 9 pairs</td>
+                <td>EV = RM1,812.50</td>
+            </tr>
+            <tr>
+                <td><strong>B1(a)</strong></td>
+                <td>REJECT H₀ - Preference dependent on year</td>
+                <td>χ² = 12.168</td>
+            </tr>
+            <tr>
+                <td><strong>B1(b)</strong></td>
+                <td>FAIL TO REJECT H₀ - Calories accurate</td>
+                <td>t = 0.838</td>
+            </tr>
+            <tr>
+                <td><strong>B2(a)</strong></td>
+                <td>Full Launch (EV & EOL)</td>
+                <td>EVPI = RM6,000</td>
+            </tr>
+            <tr>
+                <td><strong>B2(b)i</strong></td>
+                <td>Strategy Z (Maximin)</td>
+                <td>Min = -5</td>
+            </tr>
+            <tr>
+                <td><strong>B2(b)ii</strong></td>
+                <td>Strategy X (Minimax Regret)</td>
+                <td>Max Regret = 35</td>
+            </tr>
+            <tr>
+                <td><strong>B2(b)iii</strong></td>
+                <td>Strategy X or Y (Equal)</td>
+                <td>66.67 each</td>
+            </tr>
+            <tr>
+                <td><strong>B2(b)iv</strong></td>
+                <td>Strategy X (Hurwicz)</td>
+                <td>H = 114</td>
+            </tr>
+        </table>
+
+        <div style="text-align: center; margin-top: 50px; padding: 20px; border: 3px double #333;">
+            <strong style="font-size: 18px;">END OF EXAMINATION</strong><br>
+            <em style="font-size: 14px; color: #666;">Total Marks: 100</em>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function scrollToSection(id) {
+        const element = document.getElementById(id);
+        if (element) {
+            element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            
+            // Highlight the section briefly
+            element.style.background = '#fef08a';
+            setTimeout(() => {
+                element.style.background = 'transparent';
+            }, 1000);
+        }
+
+        // Update active button
+        document.querySelectorAll('.nav-btn').forEach(btn => {
+            btn.classList.remove('active');
+        });
+        event.target.classList.add('active');
+    }
+
+    // Add smooth scroll on page load
+    window.addEventListener('load', () => {
+        console.log('Exam paper loaded successfully!');
+    });
+</script>
+</body>
+</html>
